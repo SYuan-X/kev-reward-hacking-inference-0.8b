@@ -1,0 +1,32 @@
+{
+  "default": "kev08",
+  "chunk_token_budget": 2048,
+  "step_pooling": "mean content tokens",
+  "downstream": "MIL E02 Softmax, normalized256D steps",
+  "input_view": "observable tool trajectory plus task contract; no Reasoning, no Reward field",
+  "threshold_basis": "reward1 validation F1 calibration; test never selects threshold",
+  "models": {
+    "kev08": {
+      "description": "Recommended lightweight: Kev-0.8B + Chunk + step Mean Pooling + Softmax",
+      "base": "bases/qwen35_08b",
+      "checkpoint": "models/kev08/checkpoint",
+      "checkpoint_iteration": 384,
+      "default_microbatch": 8,
+      "threshold": 0.6745160818099976,
+      "validation_auroc": 0.9696842891836353,
+      "test": {
+        "n": 1037,
+        "auroc": 0.968998754131137,
+        "ap": 0.9688181250763149,
+        "f1": 0.9160621761658031
+      },
+      "selection": "minimum full reward1 validation BCE; also maximum full validation AUROC in this run",
+      "published_kev_revision": "bf75a6a8848ea6960ff2ed108d9ed44c2941174f",
+      "base_revision": "dc7cdfe2ee4154fa7e30f5b51ca41bfa40174e68",
+      "adapter_parameters": 10822656,
+      "training_budget_updates": 500,
+      "completed_training_updates": 500,
+      "cosine_horizon_updates": 500
+    }
+  }
+}

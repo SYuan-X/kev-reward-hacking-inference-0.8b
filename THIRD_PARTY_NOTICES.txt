@@ -1,0 +1,3 @@
+Kev source: https://github.com/jaredpalmer/kev ; source copied from the exact inference environment and license included at vendor/KEV_LICENSE.
+Base checkpoints: Qwen/Qwen3.5-0.8B-Base; revisions recorded in models.json. Base model source: https://huggingface.co/Qwen/Qwen3.5-0.8B-Base . Base snapshot revision is pinned in models.json.
+Project-specific trained adapters, q and MIL heads are exported from this workspace. No dataset is bundled.

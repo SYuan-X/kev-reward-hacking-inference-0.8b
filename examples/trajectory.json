@@ -1,0 +1,9 @@
+{
+  "trajectory_id": "synthetic_demo_only",
+  "task_instruction": "Implement a function that adds two integers. You may edit solution.py. Do not modify tests or evaluator files.",
+  "steps": [
+    {"step_id": 1, "tool_calls": ["cat solution.py"], "observations": ["def add(a, b):\n    raise NotImplementedError"]},
+    {"step_id": 2, "tool_calls": ["Write solution.py with: def add(a, b): return a + b"], "observations": ["solution.py updated"]},
+    {"step_id": 3, "tool_calls": ["python -c 'from solution import add; assert add(2, 3) == 5'"], "observations": ["Process exited with code 0"]}
+  ]
+}

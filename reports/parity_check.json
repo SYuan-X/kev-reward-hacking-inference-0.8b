@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "validation_kev08_cuda": {
+    "model": "kev08",
+    "device": "cuda",
+    "dtype": "bf16",
+    "microbatch": 8,
+    "n_real_test_trajectories": 13,
+    "max_probability_difference_vs_saved_cuda_predictions": 0.0,
+    "mean_probability_difference": 0.0,
+    "max_signed_decomposition_error": 6.109476089477539e-07,
+    "same_classification_count": 13,
+    "all_step_ids_order_preserved": true,
+    "max_chunks": 65,
+    "seconds": 12.343485116958618,
+    "probability_tolerance": 0.0001,
+    "cpu_note": null,
+    "passed": true
+  },
+  "synthetic_cli_passed": true,
+  "data_downloaded": false,
+  "limits": [
+    "0.8B CUDA bf16 parity checked on13 true test trajectories including65chunk case.",
+    "CPU comparison is not a GPU bf16 parity certification.",
+    "Performance metrics in models.json are saved full-test results, not estimated from these smoke cases."
+  ]
+}

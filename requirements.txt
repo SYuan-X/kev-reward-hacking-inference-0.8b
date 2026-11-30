@@ -1,0 +1,12 @@
+# Reference software versions used on Linux/CUDA. Python3.12/3.13 recommended.
+# Install the appropriate torch2.8.0 wheel for your OS/CUDA first if necessary.
+torch==2.8.0
+transformers==5.17.0
+peft==0.21.0
+safetensors==0.8.0
+accelerate==1.15.0
+pydantic==2.13.5
+tokenizers==0.23.2
+huggingface-hub==1.32.0
+numpy==2.5.3
+einops==0.8.2
