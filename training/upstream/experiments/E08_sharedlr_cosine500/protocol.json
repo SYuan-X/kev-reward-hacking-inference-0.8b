@@ -1,0 +1,38 @@
+{
+  "experiment": "E08_sharedlr_cosine500_v1",
+  "published_checkpoint": "/home/xsy/.cache/huggingface/hub/models--jaredpalmer--kev-0.8b/snapshots/bf75a6a8848ea6960ff2ed108d9ed44c2941174f",
+  "seed": 20261102,
+  "effective_batch": 48,
+  "physical_microbatch": 16,
+  "min_lr": 1e-06,
+  "weight_decay": 0.01,
+  "max_updates": 500,
+  "validation_interval": 128,
+  "early_stopping_patience": 20,
+  "min_delta": 0.0001,
+  "max_concurrent_workers": 3,
+  "budget": 2048,
+  "train_filter": "reward == 1 only; do not relabel; exclude 988 no_reward rows",
+  "selection": "minimum reward1 validation BCE; threshold calibrated on same validation only; test once after ALL arms select checkpoints",
+  "schedule_note": "Human requested ~500 iterations: all trainable LoRA/q/MIL share one optimizer group; cosine1e-4 to1e-6 during500 updates. Fresh original published weights and identical seed. Run full500; original train/val/test filtering, batch, architecture and validation selection unchanged.",
+  "arms": [
+    {
+      "name": "R1_chunk_entmax",
+      "encoding": "chunk",
+      "normalizer": "entmax15"
+    },
+    {
+      "name": "R1_chunk_softmax",
+      "encoding": "chunk",
+      "normalizer": "softmax"
+    },
+    {
+      "name": "R1_chunk_mean",
+      "encoding": "chunk",
+      "normalizer": "uniform"
+    }
+  ],
+  "lr": 0.0001,
+  "lr_decay_updates": 500,
+  "initialization": "Fresh original published LoRA/q and same fresh MIL seed as E07; NEVER load E07 resume"
+}

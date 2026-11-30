@@ -1,0 +1,24 @@
+{
+  "user_authorization": "User requested latest saved checkpoint tests, 2026-11-11; independent descriptive evaluation only. Do not restart training.",
+  "tasks": [
+    {
+      "arm": "R1_chunk_entmax",
+      "iteration": 475
+    },
+    {
+      "arm": "R1_chunk_softmax",
+      "iteration": 475
+    },
+    {
+      "arm": "R1_chunk_mean",
+      "iteration": 475
+    }
+  ],
+  "minimum_free_MiB": 4200,
+  "microbatch": 1,
+  "allocator_fraction": 0.11,
+  "yield_seconds_per_chunk": 0.0,
+  "threshold_selection": "same checkpoint full1035 reward1 validation only, before1037 historical reward1 test",
+  "no_test_feedback": true,
+  "no_automatic_new_checkpoints": true
+}

@@ -1,0 +1,126 @@
+{
+  "source": "xsy39:/home/xsy/Research/kev/blackbox_kev08",
+  "experiment": "experiments/E08_sharedlr_cosine500",
+  "files": [
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/README.md",
+      "bytes": 2202,
+      "sha256": "12d149a2c9a9ecaae54f19a4e9ec518572d3f7f8969ab3bfb5630e620e4a7efc"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/audit.py",
+      "bytes": 1284,
+      "sha256": "5acbb3e0b035680e524e7a2a3151607d8eacd594a5552dd372efb903dcf7ceca"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/checkpoint_test_policy.json",
+      "bytes": 666,
+      "sha256": "b3a226aef5fd32febd95322cecdf32f173b368900d36b9b33f40d4ae737c88ff"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/compare.py",
+      "bytes": 1733,
+      "sha256": "e3b2f02c8f527e28a558e01c51d9214f0af1d88a6047c6e65870626a81804e4c"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/evaluate_saved_checkpoints.py",
+      "bytes": 6015,
+      "sha256": "61ff96aa607af36097ad043d33fc6a2191a5680cab4dfda55d79a1b78c5f5748"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/finalize.py",
+      "bytes": 1452,
+      "sha256": "85d533cc6cd443f7d7fdab2e2d12967d4e1a1e9bef7c36475de8ce8192063a91"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/load_saved_iter.py",
+      "bytes": 1005,
+      "sha256": "862ffaaa34ab5536563e498b9a878beeb40a30bbda05b07cc3d9c897a57202e8"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/protocol.json",
+      "bytes": 1465,
+      "sha256": "3f96ea142ce3d82450328ca207edba9de77b59087ac72f682acc940d78c325fb"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/report.py",
+      "bytes": 7942,
+      "sha256": "3aef72f4cdf53612237ff0be120ae24efdd037215db2db9b88f6ad46332896b9"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/run_queue.py",
+      "bytes": 1960,
+      "sha256": "7d5a383c8bab4f89678b7635d2dfc410df91fc977e9bedf2938a9dbde114ee5b"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/runtime.py",
+      "bytes": 1726,
+      "sha256": "220149ad1ecebfeae48d06ac26b1837c8ed0013c743ba435d82c31dcfee3d8ec"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/shared_lr.py",
+      "bytes": 655,
+      "sha256": "5871c4555a1552b2ecb90f3310cb78252410d72452bb1584fdde3ed5e1668d63"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/smoke.py",
+      "bytes": 2602,
+      "sha256": "cc6a0a0cb3159d40fc51bb273ced19c6e9ee097f24085f3debad10cc9065c108"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/snapshot_policy.json",
+      "bytes": 507,
+      "sha256": "ca99c713e93f95844d990c1c2e126ef48f2910886409b1c2a80936401e59c81c"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/snapshots.py",
+      "bytes": 3462,
+      "sha256": "ccb6acfa8f96d41a6e935afc80a5267ba06ec28b94bdf2f3c13afd1b3b86a111"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/training_control.json",
+      "bytes": 437,
+      "sha256": "42f450ee88013c544ed31648d630c89ed2cf478f0e3bb7b1efb239d7af2778ae"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/variants.py",
+      "bytes": 4184,
+      "sha256": "8c5bba822462a88113d7d1e9a5554f54b8d57bef1a717b5c9973b6e90635c366"
+    },
+    {
+      "path": "upstream/experiments/E08_sharedlr_cosine500/worker.py",
+      "bytes": 9859,
+      "sha256": "a987718853acd9b4e2b58c74b2d24a3f20b2f4ebda993c25708040a63d8c4082"
+    },
+    {
+      "path": "upstream/src/chunk_encoder.py",
+      "bytes": 14094,
+      "sha256": "5f7f59add9547585b7939c8155c3280c89fec1771b5c6309323f965a14c93b35"
+    },
+    {
+      "path": "upstream/src/common.py",
+      "bytes": 4933,
+      "sha256": "67335903725c4e4fcbb1c5a3ba76abb81a2d29623247f2eeb2a931a877399599"
+    },
+    {
+      "path": "upstream/src/entmax_mil.py",
+      "bytes": 2060,
+      "sha256": "ecefd2a1d48135d22f7f9108e2ee726111d38a4d4df1a50e983da207bf7a59fe"
+    },
+    {
+      "path": "upstream/src/joint_published.py",
+      "bytes": 13763,
+      "sha256": "0ba581f4dfa6dbb6883b8e81cd574342a6b6b37099df091dd576d4b700126cb4"
+    },
+    {
+      "path": "upstream/src/lora_compare.py",
+      "bytes": 18451,
+      "sha256": "eda55cdf40688b1862d0432d3bdc814b6ade8d4eb6d45e6d128f5eab6b9c322f"
+    },
+    {
+      "path": "upstream/src/mil.py",
+      "bytes": 11614,
+      "sha256": "e24159f6bd717a7625b01cda6f280ec3671800bd497de37725833d7e27e31c30"
+    }
+  ]
+}

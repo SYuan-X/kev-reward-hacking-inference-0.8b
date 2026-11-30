@@ -1,0 +1,10 @@
+{
+  "minimum_updates_before_early_stopping": 500,
+  "early_stopping_patience": 20,
+  "full_validation_interval": 128,
+  "diagnostic_validation_interval": 1,
+  "diagnostic_validation_n": 16,
+  "diagnostic_seed": 20261109,
+  "diagnostic_used_for_selection": false,
+  "note": "Human requested about500iter; run full500 without earlier stopping. Full validation128/256/384/final500. Original fixed16 per-iter diagnostic subset unchanged."
+}
